@@ -1,0 +1,1 @@
+1.Browser can make maximum 6 - 8 request (API calls) parallel
